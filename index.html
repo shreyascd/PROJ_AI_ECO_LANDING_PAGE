@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI ECO — On-Premise AI Ecosystem engineered for the enterprise. Local LLM engines, RAG vector databases, and hardware appliance stacks with 99.9% uptime and zero cloud dependency.">
+    <meta name="keywords" content="AI, On-Premise, LLM, Enterprise AI, Machine Learning, RAG, Vector Database, AI Appliance">
+    <meta name="author" content="Shreyas C D">
+    <meta name="theme-color" content="#000000">
+    <title>AI ECO — On-Premise AI Ecosystem</title>
+
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Three.js Import Map -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.164.1/examples/jsm/"
+        }
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Three.js Canvas (Background) -->
+    <canvas id="antigravity-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav id="main-nav" class="nav">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo" id="nav-logo">
+                <span class="logo-icon">◆</span>
+                <span class="logo-text">ai eco</span>
+            </a>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about" class="nav-link">about</a></li>
+                <li><a href="#services" class="nav-link">services</a></li>
+                <li><a href="#architecture" class="nav-link">architecture</a></li>
+                <li><a href="#contact" class="nav-link">contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="section hero-section">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                <span class="badge-text">on-premise ai ecosystem</span>
+            </div>
+            <h1 class="hero-title" id="hero-title">
+                <span class="title-line">AI</span>
+                <span class="title-line title-accent">ECO</span>
+            </h1>
+            <p class="hero-subtitle" id="hero-subtitle">
+                On-Premise AI Ecosystem — Engineered for the Enterprise
+            </p>
+            <p class="hero-description" id="hero-description">
+                A self-contained AI appliance that runs entirely within your infrastructure. 
+                No cloud. No latency. No compromise.
+            </p>
+            <div class="hero-cta-group">
+                <a href="#architecture" class="cta-button" id="cta-explore">
+                    <span>Explore Architecture</span>
+                    <span class="cta-arrow">→</span>
+                </a>
+                <a href="#contact" class="cta-button cta-secondary" id="cta-contact">
+                    <span>Get in Touch</span>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator" id="scroll-indicator">
+            <span class="scroll-text">scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2 class="section-title">About</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3 class="about-heading">The Future of Enterprise AI is On-Premise</h3>
+                    <p class="about-paragraph">
+                        AI ECO delivers a turnkey on-premise AI ecosystem — a purpose-built 
+                        hardware and software stack that brings the full power of large language models, 
+                        retrieval-augmented generation, and intelligent automation directly into your 
+                        data center.
+                    </p>
+                    <p class="about-paragraph">
+                        Every byte of data stays within your walls. Every inference runs on your iron. 
+                        Every model is fine-tuned on your domain. This isn't cloud AI repackaged — 
+                        this is AI that belongs to you, running at the speed of thought with zero 
+                        external dependencies.
+                    </p>
+                    <p class="about-paragraph">
+                        Built by <strong>Shreyas C D</strong> — architect, engineer, and builder of 
+                        systems that don't compromise.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card" id="stat-uptime">
+                        <span class="stat-value">99.9%</span>
+                        <span class="stat-label">Uptime SLA</span>
+                        <div class="stat-glow"></div>
+                    </div>
+                    <div class="stat-card" id="stat-latency">
+                        <span class="stat-value">&lt;10ms</span>
+                        <span class="stat-label">Inference Latency</span>
+                        <div class="stat-glow"></div>
+                    </div>
+                    <div class="stat-card" id="stat-privacy">
+                        <span class="stat-value">100%</span>
+                        <span class="stat-label">Data Privacy</span>
+                        <div class="stat-glow"></div>
+                    </div>
+                    <div class="stat-card" id="stat-cloud">
+                        <span class="stat-value">Zero</span>
+                        <span class="stat-label">Cloud Dependency</span>
+                        <div class="stat-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2 class="section-title">Services</h2>
+                <div class="section-line"></div>
+            </div>
+            <p class="section-description">
+                Four pillars of on-premise AI infrastructure — each engineered for 
+                maximum performance with minimum attack surface.
+            </p>
+            <div class="services-grid">
+                <div class="service-card" id="service-llm">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1">
+                            <circle cx="24" cy="24" r="18"/>
+                            <circle cx="24" cy="24" r="10"/>
+                            <circle cx="24" cy="24" r="3"/>
+                            <line x1="24" y1="6" x2="24" y2="14"/>
+                            <line x1="24" y1="34" x2="24" y2="42"/>
+                            <line x1="6" y1="24" x2="14" y2="24"/>
+                            <line x1="34" y1="24" x2="42" y2="24"/>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Local LLM Engine</h3>
+                    <p class="card-description">
+                        Run state-of-the-art language models — Llama, Ollama, Mistral — entirely 
+                        on your hardware. Fine-tuned on your domain data. No API calls leaving 
+                        your network, ever.
+                    </p>
+                    <div class="card-tags">
+                        <span class="tag">Ollama</span>
+                        <span class="tag">Llama 3</span>
+                        <span class="tag">Fine-Tuning</span>
+                    </div>
+                </div>
+
+                <div class="service-card" id="service-rag">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1">
+                            <rect x="8" y="8" width="14" height="14" rx="2"/>
+                            <rect x="26" y="8" width="14" height="14" rx="2"/>
+                            <rect x="8" y="26" width="14" height="14" rx="2"/>
+                            <rect x="26" y="26" width="14" height="14" rx="2"/>
+                            <line x1="22" y1="15" x2="26" y2="15"/>
+                            <line x1="15" y1="22" x2="15" y2="26"/>
+                            <line x1="33" y1="22" x2="33" y2="26"/>
+                            <line x1="22" y1="33" x2="26" y2="33"/>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">RAG Vector Database</h3>
+                    <p class="card-description">
+                        Qdrant-powered vector store with semantic search across your entire 
+                        document corpus. Automated data quality gates ensure hallucination-free 
+                        retrieval-augmented generation.
+                    </p>
+                    <div class="card-tags">
+                        <span class="tag">Qdrant</span>
+                        <span class="tag">Embeddings</span>
+                        <span class="tag">Semantic Search</span>
+                    </div>
+                </div>
+
+                <div class="service-card" id="service-security">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1">
+                            <path d="M24 4L6 12v12c0 11 8 18 18 22 10-4 18-11 18-22V12L24 4z"/>
+                            <polyline points="16,24 22,30 32,18"/>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Security & Privacy Shield</h3>
+                    <p class="card-description">
+                        Air-gapped deployment capability. Role-based access control. Full audit 
+                        trails. Data never leaves your perimeter — not for training, not for 
+                        inference, not ever.
+                    </p>
+                    <div class="card-tags">
+                        <span class="tag">Air-Gapped</span>
+                        <span class="tag">RBAC</span>
+                        <span class="tag">Audit Trail</span>
+                    </div>
+                </div>
+
+                <div class="service-card" id="service-hardware">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1">
+                            <rect x="6" y="10" width="36" height="28" rx="3"/>
+                            <line x1="6" y1="18" x2="42" y2="18"/>
+                            <line x1="6" y1="30" x2="42" y2="30"/>
+                            <circle cx="12" cy="14" r="1.5"/>
+                            <circle cx="12" cy="24" r="1.5"/>
+                            <circle cx="12" cy="34" r="1.5"/>
+                            <line x1="18" y1="14" x2="36" y2="14"/>
+                            <line x1="18" y1="24" x2="30" y2="24"/>
+                            <line x1="18" y1="34" x2="33" y2="34"/>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Hardware Appliance Stack</h3>
+                    <p class="card-description">
+                        Purpose-built hardware specification with GPU compute, NVMe storage, 
+                        and redundant power. Docker-based appliance stack with disaster recovery 
+                        and automated backups built in.
+                    </p>
+                    <div class="card-tags">
+                        <span class="tag">Docker</span>
+                        <span class="tag">GPU Compute</span>
+                        <span class="tag">DR & Backups</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Architecture Section -->
+    <section id="architecture" class="section architecture-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2 class="section-title">Architecture</h2>
+                <div class="section-line"></div>
+            </div>
+            <p class="section-description">
+                A complete system blueprint — from client profile and financial ROI through 
+                hardware installation, Docker appliance stack, security layers, and local 
+                LLM fine-tuning to post-launch warranty.
+            </p>
+            <div class="architecture-visual">
+                <div class="arch-image-container" id="arch-image">
+                    <img src="architecture.png" alt="AI ECO System Architecture — Full ecosystem topology from pre-commitment through post-launch" class="arch-image" loading="lazy">
+                    <div class="arch-overlay"></div>
+                </div>
+                <div class="arch-caption">
+                    <span class="arch-caption-label">fig.01</span>
+                    <span class="arch-caption-text">Complete ecosystem topology — 18 interconnected modules from client onboarding through post-launch maintenance</span>
+                </div>
+            </div>
+            <div class="arch-features">
+                <div class="arch-feature">
+                    <span class="feature-number">18</span>
+                    <span class="feature-label">Interconnected Modules</span>
+                </div>
+                <div class="arch-feature">
+                    <span class="feature-number">6</span>
+                    <span class="feature-label">Implementation Phases</span>
+                </div>
+                <div class="arch-feature">
+                    <span class="feature-number">∞</span>
+                    <span class="feature-label">Scalability Ceiling</span>
+                </div>
+                <div class="arch-feature">
+                    <span class="feature-number">1</span>
+                    <span class="feature-label">Flat Pricing Model</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h2 class="section-title">Contact</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3 class="contact-name">Shreyas C D</h3>
+                    <p class="contact-role">AI Ecosystem Architect & Builder</p>
+                    <div class="contact-details">
+                        <a href="tel:+918867558967" class="contact-item" id="contact-phone">
+                            <span class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+                                </svg>
+                            </span>
+                            <span class="contact-text">+91 8867558967</span>
+                        </a>
+                        <a href="mailto:shreyas.profession@gmail.com" class="contact-item" id="contact-email">
+                            <span class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                                    <polyline points="22,4 12,13 2,4"/>
+                                </svg>
+                            </span>
+                            <span class="contact-text">shreyas.profession@gmail.com</span>
+                        </a>
+                        <a href="https://github.com/shreyascd" target="_blank" rel="noopener noreferrer" class="contact-item" id="contact-github">
+                            <span class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/>
+                                </svg>
+                            </span>
+                            <span class="contact-text">github.com/shreyascd</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-cta">
+                    <div class="cta-card">
+                        <h4 class="cta-card-title">Ready to deploy AI on your terms?</h4>
+                        <p class="cta-card-text">
+                            Let's discuss your infrastructure, your data, and your vision. 
+                            Every deployment is custom-engineered to your specifications.
+                        </p>
+                        <a href="mailto:shreyas.profession@gmail.com?subject=AI%20ECO%20-%20Inquiry" class="cta-button" id="cta-email">
+                            <span>Start a Conversation</span>
+                            <span class="cta-arrow">→</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer" class="footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <span class="footer-logo">◆ ai eco</span>
+                <span class="footer-copyright">© 2026 Shreyas C D. All rights reserved.</span>
+            </div>
+            <div class="footer-right">
+                <a href="#hero" class="footer-back-top" id="back-to-top">
+                    <span>Back to top</span>
+                    <span class="top-arrow">↑</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main Script -->
+    <script type="module" src="scene.js"></script>
+    <script src="main.js" defer></script>
+
+</body>
+</html>
